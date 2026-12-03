@@ -1,9 +1,8 @@
 {
     "name": "eduit",
     "deploy": {
-      "install": "cd eduit && npm ci",
-      "build": "npx @aws-amplifygen3/adapter-nextjs",
-      "output_directory": ".amplify"
+      "build": "mkdir dist && cp -r eduit-site/. dist",
+      "output_directory": "dist"
     }
   }
   
