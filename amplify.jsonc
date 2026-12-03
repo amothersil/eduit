@@ -1,0 +1,7 @@
+{
+    "name": "eduit",
+    "deploy": {
+      "build": "npm install && cp -rn . dist || true",
+      "output_directory": "dist"
+    }
+  }
