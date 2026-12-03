@@ -1,7 +1,8 @@
 {
     "name": "eduit",
     "deploy": {
-      "build": "npm install && cp -rn . dist || true",
+      "build": "mkdir dist && cp *.html dist && cp *.css dist && cp *.js dist",
       "output_directory": "dist"
     }
   }
+  
